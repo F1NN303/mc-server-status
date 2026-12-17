@@ -1,15 +1,11 @@
 {
-  "generated": "2026-12-17T02:28:16.361Z",
+  "generated": "2026-12-17T08:44:18.891Z",
   "service": {
     "name": "Minecraft Bedrock",
     "host": "important-instrumentation.gl.at.ply.gg",
     "port": 18232
   },
   "history": [
-    {
-      "ts": "2026-06-05T21:00:17.716Z",
-      "ok": false
-    },
     {
       "ts": "2026-06-05T22:19:23.789Z",
       "ok": false
@@ -8068,6 +8064,10 @@
     },
     {
       "ts": "2026-12-17T02:28:16.361Z",
+      "ok": false
+    },
+    {
+      "ts": "2026-12-17T08:44:18.891Z",
       "ok": false
     }
   ]
